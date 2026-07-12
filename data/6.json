@@ -1,0 +1,390 @@
+{
+  "title": "CÂU HỎI VÀ ĐÁP ÁN ÔN TẬP PLĐC - ĐỀ 6",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Pháp luật có tính quy phạm phổ biến có nghĩa là:",
+      "options": {
+        "A": "Các quy phạm pháp luật được áp dụng một lần duy nhất",
+        "B": "Quy phạm pháp luật được áp dụng nhiều lần",
+        "C": "Quy phạm pháp luật được khái quát hóa từ nhiều trường hợp mang tính phổ biến trong xã hội",
+        "D": "Cả B và C"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "question": "Khi nghiên cứu về bản chất của pháp luật thì khẳng định nào sau đây là sai:",
+      "options": {
+        "A": "Pháp luật vừa mang tính chủ quan lại vừa mang tính khách quan",
+        "B": "Pháp luật là ý chí của giai cấp thống trị được đề lên thành luật",
+        "C": "Pháp luật bao giờ cũng thể hiện bản chất giai cấp rõ nét hơn bản chất xã hội",
+        "D": "Pháp luật là hiện tượng vừa mang tính giai cấp vừa mang tính xã hội"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "question": "Chọn phương án đúng nhất để điền vào chỗ trống: Xuất phát từ ... cho nên bất cứ nhà nước nào cũng dùng pháp luật làm phương tiện chủ yếu để quản lý mọi mặt đời sống xã hội.",
+      "options": {
+        "A": "Tính cưỡng chế của pháp luật",
+        "B": "Những thuộc tính cơ bản của pháp luật",
+        "C": "Tính xác định chặt chẽ về mặt hình thức",
+        "D": "Tính quy phạm phổ biến của pháp luật"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "question": "Đáp án nào sau đây thể hiện thuộc tính của pháp luật:",
+      "options": {
+        "A": "Tính chính xác",
+        "B": "Tính quy phạm phổ biến và bắt buộc chung",
+        "C": "Tính minh bạch",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "question": "Nội dung của pháp luật phải quy định rõ ràng chặt chẽ trong các văn bản pháp luật là biểu hiện của thuộc tính nào của pháp luật:",
+      "options": {
+        "A": "Tính quy phạm phổ biến",
+        "B": "Tất cả các đáp án trên",
+        "C": "Tính xác định chặt chẽ về mặt hình thức của pháp luật",
+        "D": "Tính bắt buộc"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "question": "Pháp luật chủ nô quy định:",
+      "options": {
+        "A": "Quyền lực của mọi người trong xã hội là như nhau",
+        "B": "Công khai quyền lực vô hạn của chủ nô",
+        "C": "Tình trạng vô quyền của giai cấp nô lệ",
+        "D": "Cả B và C"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "question": "Nhận định nào sau đây không đúng về pháp luật chủ nô:",
+      "options": {
+        "A": "Công khai bảo vệ quyền tư hữu của chủ nô",
+        "B": "Củng cố tình trạng bất bình đẳng trong xã hội",
+        "C": "Là kiểu pháp luật đầu tiên trong lịch sử",
+        "D": "Mang nặng dấu ấn tôn giáo"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "question": "Đặc điểm của pháp luật phong kiến là gì:",
+      "options": {
+        "A": "Mang nặng dấu ấn tôn giáo",
+        "B": "Cả ba đáp án trên",
+        "C": "Quy định những hình phạt rất tàn bạo",
+        "D": "Bảo vệ chế độ tư hữu của giai cấp thống trị"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "question": "Kiểu pháp luật phong kiến thể hiện ý chí của:",
+      "options": {
+        "A": "Cả ba câu trên đều đúng",
+        "B": "Giai cấp thống trị",
+        "C": "Giai cấp địa chủ",
+        "D": "Giai cấp phong kiến"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "question": "Hình thức phổ biến nhất của pháp luật chủ nô là:",
+      "options": {
+        "A": "Tín điều tôn giáo",
+        "B": "Văn bản pháp luật",
+        "C": "Tập quán pháp",
+        "D": "Tiền lệ pháp"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "question": "Pháp luật chủ nô cho phép chủ nô có quyền chiếm hữu đối với:",
+      "options": {
+        "A": "Cả ba đáp án trên",
+        "B": "Tài sản",
+        "C": "Tư liệu sản xuất",
+        "D": "Nô lệ"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "question": "Kiểu pháp luật nào chịu ảnh hưởng mạnh mẽ của tôn giáo:",
+      "options": {
+        "A": "Pháp luật xã hội chủ nghĩa",
+        "B": "Pháp luật tư sản",
+        "C": "Pháp luật phong kiến",
+        "D": "Pháp luật chủ nô"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 13,
+      "question": "Nguồn luật chủ yếu của hệ thống Common Law là gì:",
+      "options": {
+        "A": "Lẽ phải",
+        "B": "Án lệ",
+        "C": "Văn bản pháp luật",
+        "D": "Tập quán pháp"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "question": "Hình thức tranh tụng được dùng chủ yếu trong hệ thống Common Law là hình thức nào:",
+      "options": {
+        "A": "Tranh tụng tại tòa",
+        "B": "Tranh tụng hành chính",
+        "C": "Tranh tụng hình sự",
+        "D": "Tranh tụng dân sự"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "question": "Đối tượng điều chỉnh của pháp luật dân sự là:",
+      "options": {
+        "A": "Quan hệ tài sản và quan hệ nhân thân",
+        "B": "Chế độ kinh tế, chính trị, xã hội",
+        "C": "Tội phạm và hình phạt",
+        "D": "Bộ máy nhà nước"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "question": "Phương pháp điều chỉnh của ngành luật dân sự là gì:",
+      "options": {
+        "A": "Bình đẳng, thỏa thuận",
+        "B": "Quyền uy thỏa thuận",
+        "C": "Quyền uy bình đẳng",
+        "D": "Quyền uy phục tùng"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "question": "Tài sản bao gồm những gì:",
+      "options": {
+        "A": "Vật, tiền, giấy tờ có giá, quyền tài sản",
+        "B": "Vật, tiền, giấy tờ có giá, quyền sở hữu",
+        "C": "Tiền, giấy tờ có giá",
+        "D": "Vật, tiền"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "question": "Quyền sở hữu bao gồm mấy loại quyền:",
+      "options": {
+        "A": "3 (chiếm hữu, sử dụng, định đoạt)",
+        "B": "2 (chiếm hữu, định đoạt)",
+        "C": "2 (chiếm hữu, sử dụng)",
+        "D": "1 (chiếm hữu)"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "question": "Trong thời gian thế chấp tài sản, chủ sở hữu có quyền như thế nào:",
+      "options": {
+        "A": "Có quyền sử dụng nhưng không có quyền định đoạt",
+        "B": "Không có quyền chiếm hữu và có quyền sử dụng nhưng vẫn có quyền định đoạt",
+        "C": "Có quyền chiếm hữu và quyền sử dụng nhưng bị hạn chế quyền định đoạt",
+        "D": "Có quyền chiếm hữu nhưng không có quyền định đoạt"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "question": "Di sản thừa kế là:",
+      "options": {
+        "A": "Chỉ có tài sản riêng của người chết",
+        "B": "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác",
+        "C": "1/2 tài sản chung của vợ chồng khi người đó chết",
+        "D": "Toàn bộ tài sản của người chết"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "question": "Chia tài sản thừa kế theo pháp luật là chia:",
+      "options": {
+        "A": "Theo di chúc mà người chết để lại",
+        "B": "Cả diện thừa kế và hàng thừa kế",
+        "C": "Theo hàng thừa kế",
+        "D": "Theo diện thừa kế"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "question": "Di chúc được coi là hợp pháp khi thỏa mãn những điều kiện luật định về:",
+      "options": {
+        "A": "Nội dung di chúc",
+        "B": "Người lập di chúc",
+        "C": "Hình thức di chúc",
+        "D": "Cả ba đáp án trên"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "question": "Nguyên tắc chia thừa kế theo pháp luật:",
+      "options": {
+        "A": "Cả B và C đều đúng",
+        "B": "Những người thừa kế cùng hàng được chia phần di sản bằng nhau",
+        "C": "Hàng thừa kế sau chỉ được nhận di sản thừa kế khi không còn ai ở hàng thừa kế trước",
+        "D": "Tất cả các hàng thừa kế đều được chia tài sản nhưng với các phần không bằng nhau"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 24,
+      "question": "Hợp đồng là ... giữa các bên về việc xác lập thay đổi hoặc chấm dứt các quyền và nghĩa vụ dân sự:",
+      "options": {
+        "A": "Sự thỏa thuận",
+        "B": "Cả 3 đáp án đều sai",
+        "C": "Sự liên kết",
+        "D": "Sự hợp tác"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "question": "Pháp luật đại cương nằm trong hệ thống của:",
+      "options": {
+        "A": "Ngành luật khoa học pháp lý chuyên ngành liên quan",
+        "B": "Ngành luật khoa học pháp lý quốc tế",
+        "C": "Ngành luật khoa học pháp lý cơ bản",
+        "D": "Ngành luật khoa học pháp lý ứng dụng kỹ thuật"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "question": "Đặc điểm nào sau đây là dấu hiệu đặc trưng của nhà nước?",
+      "options": {
+        "A": "Nhà nước ban hành pháp luật và đảm bảo thực hiện pháp luật",
+        "B": "Nhà nước chỉ tồn tại trong xã hội có giai cấp",
+        "C": "Nhà nước ra đời khi có sự xuất hiện chế độ tư hữu và phân hóa xã hội",
+        "D": "Nhà nước luôn mang bản chất giai cấp và bản chất xã hội"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 27,
+      "question": "Đặc điểm nào sau đây không phải là dấu hiệu đặc trưng của nhà nước:",
+      "options": {
+        "A": "Nhà nước chia dân cư căn cứ vào nghề nghiệp và địa vị xã hội của họ",
+        "B": "Nhà nước có chủ quyền quốc gia",
+        "C": "Nhà nước thiết lập một quyền lực công cộng đặc biệt nhằm đảm bảo thực hiện bằng bộ máy cưỡng chế đặc thù",
+        "D": "Nhà nước ban hành các loại thuế và tổ chức việc thu thuế dưới hình thức bắt buộc"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 28,
+      "question": "Tổ chức nào sau đây đóng vai trò là trung tâm của hệ thống chính trị:",
+      "options": {
+        "A": "Cả 3 đáp án trên",
+        "B": "Toà án nhân dân tối cao",
+        "C": "Đảng Cộng sản Việt Nam",
+        "D": "Nhà nước"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 29,
+      "question": "Nhà nước phân chia và quản lý dân cư theo các đơn vị hành chính lãnh thổ là:",
+      "options": {
+        "A": "Phân chia lãnh thổ thành những đơn vị hành chính nhỏ hơn",
+        "B": "Phân chia cư dân thành nhiều nhóm khác nhau",
+        "C": "Chia bộ máy thành nhiều đơn vị cấp nhỏ hơn",
+        "D": "Phân chia cư dân và lãnh thổ thành các đơn vị khác nhau"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "question": "Nhà nước phân chia dân cư và lãnh thổ nhằm:",
+      "options": {
+        "A": "Quản lý xã hội",
+        "B": "Thực hiện quyền lực",
+        "C": "Thực hiện chức năng",
+        "D": "Trấn áp giai cấp"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "question": "Phân chia cư dân theo các đơn vị hành chính lãnh thổ dựa trên:",
+      "options": {
+        "A": "Những đặc thù của từng đơn vị hành chính lãnh thổ",
+        "B": "Phương thức thực hiện chức năng của nhà nước",
+        "C": "Hình thức của việc thực hiện chức năng của nhà nước",
+        "D": "Đặc thù của tổ chức bộ máy nhà nước"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "question": "Chủ quyền quốc gia là:",
+      "options": {
+        "A": "Tất cả các phương án nêu trên đều đúng",
+        "B": "Quyền ban hành pháp luật của nhà nước",
+        "C": "Quyền độc lập tự quyết của quốc gia trong lĩnh vực đối ngoại",
+        "D": "Quyền độc lập tự quyết của quốc gia trong lĩnh vực đối nội"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "question": "Các nhà nước phải tôn trọng và không can thiệp lẫn nhau là dấu hiệu của đặc trưng nào của nhà nước:",
+      "options": {
+        "A": "Nhà nước quản lý dân cư của mình theo đơn vị hành chính lãnh thổ",
+        "B": "Vì nhà nước có quyền lực công cộng đặc biệt",
+        "C": "Mỗi nhà nước có hệ thống pháp luật riêng",
+        "D": "Nhà nước có chủ quyền"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 34,
+      "question": "Nhà nước thiết lập quyền lực công cộng đặc biệt tách rời ra khỏi xã hội và áp đặt lên toàn bộ xã hội thể hiện:",
+      "options": {
+        "A": "Quyền lực nhà nước mang tính chất công cộng",
+        "B": "Cả ba phương án trên đều đúng",
+        "C": "Thiết lập bộ máy nhà nước chuyên biệt",
+        "D": "Quyền lực nhà nước đã tách khỏi quyền lực xã hội"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "question": "Quyền lực công cộng đặc biệt của nhà nước được hiểu là:",
+      "options": {
+        "A": "Có thể sử dụng quyền lực kinh tế chính trị",
+        "B": "Khả năng sử dụng sức mạnh vũ lực",
+        "C": "Khả năng sử dụng biện pháp thuyết phục giáo dục",
+        "D": "Việc sử dụng sức mạnh cưỡng chế để quản lý xã hội"
+      },
+      "answer": "D"
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "title": "CÂU HỎI VÀ ĐÁP ÁN ÔN TẬP PLĐC - ĐỀ 2",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Pháp luật đại cương nghiên cứu những vấn đề cơ bản về cái gì?",
+      "options": {
+        "A": "Pháp Luật",
+        "B": "Nhà nước",
+        "C": "Kinh tế chính trị pháp luật",
+        "D": "Nhà nước và pháp luật"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 2,
+      "question": "Nội dung của môn học pháp luật đại cương?",
+      "options": {
+        "A": "Các ngành luật chính trong hệ thống pháp luật Việt Nam",
+        "B": "Các hệ thống pháp luật trên thế giới",
+        "C": "Những vấn đề cơ bản ... về nhà nước và pháp luật",
+        "D": "Cả ba đáp án trên"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "question": "Pháp luật đại cương là ngành khoa học thuộc:",
+      "options": {
+        "A": "Khoa học kỹ thuật",
+        "B": "Khoa học xã hội",
+        "C": "Khoa học chính trị",
+        "D": "Khoa học pháp lý"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "question": "Mối quan hệ giữa nhà nước và pháp luật là?",
+      "options": {
+        "A": "Quan hệ một chiều",
+        "B": "Quan hệ qua lại ràng buộc tác động lẫn nhau",
+        "C": "Không có quan hệ gì",
+        "D": "Quan hệ phụ thuộc"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "question": "Bản chất của nhà nước bao gồm:",
+      "options": {
+        "A": "Bản chất giai cấp, bản chất xã hội và bản chất kinh tế",
+        "B": "Bản chất giai cấp",
+        "C": "Bản chất xã hội",
+        "D": "Bản chất giai cấp và bản chất xã hội"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "question": "Nhà nước mang bản chất giai cấp có nghĩa là:",
+      "options": {
+        "A": "Nhà nước thuộc về một giai cấp hoặc một liên minh giai cấp nhất định trong xã hội",
+        "B": "Nhà nước chỉ thuộc về một cơ quan quyền lực tối cao trong xã hội",
+        "C": "Nhà nước chỉ thuộc về giai cấp bị trị",
+        "D": "Không có đáp án đúng"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "question": "Một trong những bản chất của nhà nước là:",
+      "options": {
+        "A": "Tính xã hội",
+        "B": "Nhà nước đặt ra thuế và thu thuế dưới hình thức bắt buộc",
+        "C": "Nhà nước có chủ quyền duy nhất",
+        "D": "Tất cả đáp án đều đúng"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "question": "Thông qua nhà nước giai cấp thống trị nắm giữ trong tay những loại quyền lực nào?",
+      "options": {
+        "A": "Cả A và C",
+        "B": "Quyền lực tinh thần",
+        "C": "Quyền lực kinh tế, quyền lực chính trị",
+        "D": "Quyền lực kinh tế, quyền lực chính trị, quyền lực tư tưởng"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "question": "Quyền lực nào tạo ra sự lệ thuộc cơ bản giữa giai cấp bị trị với giai cấp thống trị?",
+      "options": {
+        "A": "Cả ba đáp án đều đúng",
+        "B": "Quyền lực kinh tế",
+        "C": "Quyền lực tư tưởng",
+        "D": "Quyền lực chính trị"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "question": "Quyền lực tư tưởng nghĩa là gì?",
+      "options": {
+        "A": "Giai cấp bị thống trị thông qua nhà nước để xây dựng hệ tư tưởng của mình trở thành hệ tư tưởng thống trị trong xã hội",
+        "B": "Giai cấp thống trị thông qua pháp luật để xây dựng hệ tư tưởng của mình trở thành hệ tư tưởng thống trị trong xã hội",
+        "C": "Giai cấp thống trị thông qua nhà nước để xây dựng hệ tư tưởng của mình trở thành hệ tư tưởng thống trị trong xã hội",
+        "D": "Giai cấp thống trị thông qua nhà nước và pháp luật để xây dựng hệ tư tưởng của mình trở thành hệ tư tưởng thống trị trong xã hội"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "question": "Tính giai cấp của nhà nước thể hiện:",
+      "options": {
+        "A": "Nhà nước là bộ máy thống trị của giai cấp này đối với giai cấp khác",
+        "B": "Nhà nước là bộ máy trấn áp giai cấp",
+        "C": "Nhà nước là sản phẩm của xã hội có giai cấp",
+        "D": "Cả ba đáp án trên"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "question": "Nhà nước là sản phẩm và biểu hiện của những mâu thuẫn ... không thể điều hòa được?",
+      "options": {
+        "A": "xã hội",
+        "B": "dân tộc",
+        "C": "dân tộc và giai cấp",
+        "D": "giai cấp"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "question": "Nhà nước là bộ máy duy trì sự thống trị của giai cấp này đối với giai cấp khác thể hiện bản chất gì của nhà nước?",
+      "options": {
+        "A": "Tính quyền lực",
+        "B": "Tính xã hội",
+        "C": "Tính giai cấp",
+        "D": "Tính đàn áp"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "question": "Nội dung nào không là cơ sở cho tính giai cấp của nhà nước?",
+      "options": {
+        "A": "Nhà nước có quyền lực công cộng đặc biệt và tách rời ra khỏi xã hội",
+        "B": "Nhà nước là tổ chức điều hòa những mâu thuẫn giai cấp",
+        "C": "Giai cấp là nguyên nhân ra đời của nhà nước",
+        "D": "Nhà nước là bộ máy trấn áp giai cấp"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "question": "Nhà nước có bản chất xã hội vì:",
+      "options": {
+        "A": "Nhà nước xuất hiện bởi nhu cầu bảo vệ lợi ích chung của xã hội khi nó trùng với lợi ích của giai cấp thống trị",
+        "B": "Nhà nước xuất hiện bởi nhu cầu quản lý xã hội",
+        "C": "Nhà nước xuất hiện bởi nhu cầu trấn áp giai cấp để giữ trật tự xã hội",
+        "D": "Do nhu cầu thay đổi kiểu nhà nước"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "question": "Mối quan hệ giữa tính giai cấp và tính xã hội trong bản chất của nhà nước là:",
+      "options": {
+        "A": "Tính giai cấp luôn là mặt chủ yếu quyết định tính xã hội",
+        "B": "Mâu thuẫn giữa tính giai cấp và tính xã hội",
+        "C": "Thống nhất giữa tính giai cấp và tính xã hội",
+        "D": "Là hai mặt trong một thể thống nhất"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "question": "Bản chất xã hội của nhà nước thể hiện qua việc:",
+      "options": {
+        "A": "Bảo vệ và thể hiện ý chí lợi ích chung của xã hội",
+        "B": "Bảo vệ lợi ích của giai cấp",
+        "C": "Không bảo vệ những lợi ích khác nhau trong xã hội",
+        "D": "Bảo vệ trật tự của nhà nước"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "question": "Khẳng định nào sau đây là đúng?",
+      "options": {
+        "A": "Bất cứ nhà nước nào cũng đều thể hiện bản chất giai cấp và bản chất xã hội",
+        "B": "Bất cứ nhà nước nào cũng thể hiện bản chất giai cấp rõ nét hơn bản chất xã hội",
+        "C": "Bất cứ nhà nước nào cũng thể hiện bản chất xã hội rõ nét hơn bản chất giai cấp",
+        "D": "Bất cứ nhà nước nào cũng chỉ là bộ máy duy trì sự thống trị của giai cấp này đối với giai cấp khác"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "question": "Lịch sử xã hội loài người trải qua mấy kiểu nhà nước?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 20,
+      "question": "Giai cấp thống trị trong nhà nước phong kiến là giai cấp nào?",
+      "options": {
+        "A": "Tư bản",
+        "B": "Địa chủ",
+        "C": "Tăng lữ",
+        "D": "Nông dân"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "question": "Nhà nước phong kiến củng cố và bảo vệ quyền lợi gì của giai cấp phong kiến?",
+      "options": {
+        "A": "Chiếm hữu nhà ở",
+        "B": "Chiếm hữu ruộng đất",
+        "C": "Chiếm hữu máy móc sản xuất",
+        "D": "Chiếm hữu nô lệ"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "question": "Hình thức chính thể phổ biến của nhà nước phong kiến là hình thức gì?",
+      "options": {
+        "A": "Tư bản",
+        "B": "Xã hội chủ nghĩa",
+        "C": "Quân chủ lập hiến",
+        "D": "Quân chủ"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "question": "Nhà nước phong kiến Việt Nam ghi nhận những tư tưởng của tôn giáo nào?",
+      "options": {
+        "A": "Thiên chúa giáo",
+        "B": "Phật giáo",
+        "C": "Nho giáo",
+        "D": "Cả Phật giáo và Nho giáo"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "question": "Pháp luật là một hiện tượng:",
+      "options": {
+        "A": "Chỉ mang tính xã hội không mang tính giai cấp",
+        "B": "Chỉ mang tính giai cấp không mang tính xã hội",
+        "C": "Cả ba đáp án trên đều sai",
+        "D": "Vừa mang tính xã hội vừa mang tính giai cấp"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 25,
+      "question": "Pháp luật thể hiện ý chí của giai cấp thống trị là:",
+      "options": {
+        "A": "Thuộc tính cơ bản của pháp luật",
+        "B": "Nguồn của pháp luật",
+        "C": "Bản chất xã hội của pháp luật",
+        "D": "Bản chất giai cấp của pháp luật"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 26,
+      "question": "Tính giai cấp của pháp luật thể hiện ở nhận định nào?",
+      "options": {
+        "A": "Pháp luật là ý chí của giai cấp thống trị",
+        "B": "Cả ba đáp án trên",
+        "C": "Pháp luật là sản phẩm của xã hội có giai cấp",
+        "D": "Pháp luật là công cụ điều chỉnh các mối quan hệ giai cấp"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 27,
+      "question": "Pháp luật mang bản chất xã hội vì:",
+      "options": {
+        "A": "Phù hợp với ý chí của giai cấp cầm quyền",
+        "B": "Phù hợp với ý chí của giai cấp bị trị",
+        "C": "Ghi nhận và bảo vệ lợi ích của các giai cấp và tầng lớp trong xã hội",
+        "D": "Cả ý B và C"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "question": "Tính cưỡng chế của pháp luật được thể hiện:",
+      "options": {
+        "A": "Những hành vi vi phạm pháp luật đều bị xử lý kỷ luật",
+        "B": "Những hành vi vi phạm pháp luật đều bị áp dụng hình phạt",
+        "C": "Những hành vi vi phạm pháp luật đều có thể bị áp dụng các biện pháp chế tài",
+        "D": "Những hành vi vi phạm pháp luật đều bị xử phạt hành chính"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "question": "Tính quy phạm phổ biến và bắt buộc chung của pháp luật là:",
+      "options": {
+        "A": "Chức năng của pháp luật",
+        "B": "Hình thức của pháp luật",
+        "C": "Bản chất của pháp luật",
+        "D": "Thuộc tính của pháp luật"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "question": "Ngôn ngữ pháp lý rõ ràng và chính xác thể hiện thuộc tính nào của pháp luật?",
+      "options": {
+        "A": "Tính bắt buộc chung",
+        "B": "Tính xác định chặt chẽ về mặt hình thức",
+        "C": "Không có đáp án đúng",
+        "D": "Tính quy phạm phổ biến"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 31,
+      "question": "Pháp luật được nhà nước đảm bảo thực hiện bằng biện pháp gì?",
+      "options": {
+        "A": "Cả ba đáp án trên",
+        "B": "Thỏa thuận",
+        "C": "Cưỡng chế",
+        "D": "Tự nguyện"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "question": "Pháp luật có khả năng điều chỉnh hành vi của con người là:",
+      "options": {
+        "A": "Cả ba đáp án trên",
+        "B": "Chức năng của pháp luật",
+        "C": "Thuộc tính của pháp luật",
+        "D": "Bản chất của pháp luật"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "question": "Pháp luật có mấy chức năng?",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "question": "Chức năng điều chỉnh của pháp luật có nghĩa là:",
+      "options": {
+        "A": "Pháp luật tác động tới hành vi của con người",
+        "B": "Pháp luật tác động tới ý thức và tâm lý của con người",
+        "C": "Pháp luật quy định các phương tiện nhằm mục đích bảo vệ các quan hệ xã hội",
+        "D": "Cả hai ý trên"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "question": "Chức năng giáo dục của pháp luật có nghĩa là:",
+      "options": {
+        "A": "Pháp luật tác động tới hành vi của con người",
+        "B": "Pháp luật tác động tới ý thức và tâm lý của con người",
+        "C": "Pháp luật quy định các phương tiện nhằm mục đích bảo vệ các quan hệ xã hội",
+        "D": "Cả ba ý trên"
+      },
+      "answer": "B"
+    }
+  ]
+}

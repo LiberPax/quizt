@@ -1,0 +1,335 @@
+{
+  "title": "CÂU HỎI VÀ ĐÁP ÁN ÔN TẬP PLĐC - ĐỀ 9",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Sáng chế là gì?",
+      "options": {
+        "A": "Không có phương án nào đúng",
+        "B": "Là giải pháp kỹ thuật có ứng dụng thực tiễn",
+        "C": "Là giải pháp kỹ thuật dưới dạng sản phẩm hoặc quy trình nhằm giải quyết một vấn đề xác định bằng việc ứng dụng các quy luật tự nhiên",
+        "D": "Là những công trình nghiên cứu phục vụ đời sống con người"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "question": "Kiểu dáng công nghiệp là gì?",
+      "options": {
+        "A": "Không có phương án nào đúng",
+        "B": "Là những thuộc tính tồn tại bên trong vật thể",
+        "C": "Là kiểu dáng bên ngoài sản phẩm được thể hiện bằng hình khối, đường nét, màu sắc hoặc sự kết hợp giữa các yếu tố này",
+        "D": "Là bề ngoài của vật thể"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "question": "Nhãn hiệu là gì?",
+      "options": {
+        "A": "Là dấu hiệu dùng để phân biệt hàng hoá, dịch vụ của các tổ chức, cá nhân khác nhau",
+        "B": "Là hình ảnh đại diện cho công ty, tổ chức",
+        "C": "Là biểu tượng của tổ chức, cá nhân",
+        "D": "Là hoạt động trao đổi buôn bán hàng hoá và dịch vụ giữa hai hay nhiều bên với nhau"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "question": "Khi nghiên cứu về nhà nước và pháp luật thì nó gắn liền với phương pháp nghiên cứu nào",
+      "options": {
+        "A": "Trực quan sinh động",
+        "B": "Duy vật lịch sử",
+        "C": "Duy vật biện chứng",
+        "D": "Duy vật biện chứng và duy vật lịch sử"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 5,
+      "question": "Môn học Pháp luật đại cương thuộc lĩnh vực nào của khoa học xã hội",
+      "options": {
+        "A": "Khoa học kinh tế",
+        "B": "Khoa học văn hoá",
+        "C": "Khoa học tâm lý",
+        "D": "Khoa học chính trị - pháp lý"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "question": "Trong lĩnh vực nghiên cứu khoa học pháp lý, pháp luật đại cương là",
+      "options": {
+        "A": "Nghiên cứu những vấn đề nền tảng cốt lõi của nhà nước và pháp luật",
+        "B": "Nghiên cứu về một nhà nước pháp luật cụ thể",
+        "C": "Nghiên cứu về một kiểu nhà nước kiểu pháp luật cụ thể",
+        "D": "Nghiên cứu về một hệ thống pháp luật của nhà nước"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 7,
+      "question": "Khi nghiên cứu về pháp luật đại cương liên quan tới các lĩnh vực xã hội nào",
+      "options": {
+        "A": "Lĩnh vực về tư tưởng",
+        "B": "Lĩnh vực về kinh tế",
+        "C": "Lĩnh vực về văn hoá",
+        "D": "Tất cả các lĩnh vực đã nêu"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "question": "Mục đích ra đời của nhà nước nhằm",
+      "options": {
+        "A": "Bảo vệ lợi ích của người đứng đầu",
+        "B": "Bảo vệ duy trì lặp lại trật tự xã hội",
+        "C": "Cả hai phương án trên đều sai",
+        "D": "Cả hai phương án trên đều đúng"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "question": "Đâu là chức năng đối nội của nhà nước",
+      "options": {
+        "A": "Phát triển quan hệ với các quốc gia khác",
+        "B": "Giáo dục ý thức của người dân trong xã hội",
+        "C": "Chống sự xâm lược từ bên ngoài",
+        "D": "Bảo vệ chế độ kinh tế đất nước"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "question": "Chức năng của nhà nước là thực hiện các nhiệm vụ của nhà nước trong phạm vi",
+      "options": {
+        "A": "Thực hiện những công việc trong phạm vi lãnh thổ quốc gia và những công việc của nhà nước vượt ra ngoài phạm vi lãnh thổ quốc gia",
+        "B": "Thực hiện chính sách đối nội hoặc đối ngoại",
+        "C": "Thực hiện chính sách đối nội của nhà nước",
+        "D": "Thực hiện chính sách đối ngoại"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 11,
+      "question": "Trấn áp phần tử chống đối chế độ là dấu hiệu thuộc về chức năng nào của nhà nước",
+      "options": {
+        "A": "Tất cả phương án đều sai",
+        "B": "Chức năng đối nội",
+        "C": "Chức năng đối nội hoặc chức năng đối ngoại",
+        "D": "Chức năng đối ngoại"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 12,
+      "question": "Đâu là chức năng đối ngoại của nhà nước",
+      "options": {
+        "A": "Thiết lập quan hệ với các quốc gia bên ngoài và phòng thủ đất nước",
+        "B": "Thiết lập quan hệ với các quốc gia bên ngoài",
+        "C": "Phòng thủ đất nước",
+        "D": "Bảo vệ chế độ kinh tế"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "question": "Bộ phận tạo thành bộ máy nhà nước",
+      "options": {
+        "A": "Cơ quan luật pháp",
+        "B": "Cơ quan hành pháp",
+        "C": "Cơ quan nhà nước",
+        "D": "Tất cả các cơ quan trên"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 14,
+      "question": "Hệ thống cơ quan trong bộ máy nhà nước bao gồm mấy hệ thống",
+      "options": {
+        "A": "Cơ quan lập pháp, cơ quan hành pháp và cơ quan tư pháp",
+        "B": "Cơ quan hành pháp",
+        "C": "Cơ quan lập pháp",
+        "D": "Cơ quan tư pháp"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "question": "Học thuyết được một số quốc gia trên thế giới áp dụng trong việc tổ chức bộ máy nhà nước là học thuyết nào",
+      "options": {
+        "A": "Thuyết hàn phi tử",
+        "B": "Thuyết tam quyền phân lập",
+        "C": "Thuyết bạo lực",
+        "D": "Thuyết khế ước xã hội"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "question": "Toà án thuộc hệ thống cơ quan nào trong nhà nước",
+      "options": {
+        "A": "Tư pháp",
+        "B": "Hành pháp",
+        "C": "Luật pháp",
+        "D": "Cả ba hệ thống nêu trên"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 17,
+      "question": "Ủy ban nhân dân các cấp nằm trong hệ thống cơ quan nào trong bộ máy nhà nước",
+      "options": {
+        "A": "Cơ quan hành chính",
+        "B": "Cơ quan đại diện nhân dân",
+        "C": "Cơ quan luật pháp",
+        "D": "Cơ quan xét xử"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "question": "Chính phủ là cơ quan nhà nước do",
+      "options": {
+        "A": "Cơ quan không do người dân trực tiếp bầu ra",
+        "B": "Người dân trực tiếp bầu ra",
+        "C": "Việc thành lập bởi nguyên thủ quốc gia",
+        "D": "Tòa án bầu ra"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "question": "Nguyên thủ quốc gia trong chính thể cộng hòa đại nghị do",
+      "options": {
+        "A": "Do người dân cả nước bầu ra",
+        "B": "Do nghị viện quốc hội bầu ra",
+        "C": "Tất cả các đáp án trên đều đúng",
+        "D": "Do nhân dân địa phương bầu ra"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "question": "Các bộ là cơ quan nhà nước thuộc",
+      "options": {
+        "A": "Ủy ban nhân dân",
+        "B": "Quốc hội",
+        "C": "Chính phủ",
+        "D": "Tòa án"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "question": "Tổ chức bộ máy nhà nước cộng hòa xã hội nói chung, bộ máy nhà nước cộng hòa xã hội chủ nghĩa Việt Nam nói riêng tuân theo nguyên tắc gì",
+      "options": {
+        "A": "Quyền lực nhà nước được giao cho các cơ quan độc lập đảm nhiệm để thực hiện quyền lập pháp, hành pháp và tư pháp",
+        "B": "Quyền lực nhà nước thống nhất, tất cả quyền lực nhà nước thuộc về nhân dân",
+        "C": "A, B sai",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "question": "Trong bộ máy nhà nước cộng hòa xã hội chủ nghĩa Việt Nam, hội đồng nhân dân các cấp là",
+      "options": {
+        "A": "Cơ quan của quốc hội ở địa phương",
+        "B": "Cơ quan kiêm nhiệm ở địa phương",
+        "C": "Cơ quan luật pháp",
+        "D": "Cơ quan đại diện quyền lực cao nhất ở địa phương"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "question": "Khi quy định mỗi cơ quan nhà nước có một thẩm quyền nhất định có nghĩa là",
+      "options": {
+        "A": "Cơ quan nhà nước có quyền làm những công việc không thuộc nhiệm vụ của cơ quan mình",
+        "B": "Cơ quan nhà nước được sử dụng quyền lực nhà nước ở bất kỳ công việc nào",
+        "C": "Cơ quan nhà nước chỉ được làm những gì mà pháp luật quy định",
+        "D": "Cơ quan nhà nước không được nhân danh nhà nước khi làm nhiệm vụ"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "question": "Khi thực hiện chức năng xét xử, toà án nhân danh ai để xét xử",
+      "options": {
+        "A": "Cơ quan có thẩm quyền",
+        "B": "Quốc hội",
+        "C": "Nhà nước",
+        "D": "Uỷ ban nhân dân"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "question": "Bộ máy nhà nước Việt Nam được thành lập ở mấy cấp",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "1"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "question": "Chức năng nào sau đây không phải là chức năng của pháp luật",
+      "options": {
+        "A": "Chức năng giáo dục",
+        "B": "Chức năng điều chỉnh các quan hệ xã hội",
+        "C": "Chức năng bảo vệ các quan hệ xã hội",
+        "D": "Chức năng xây dựng các quan hệ xã hội"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "question": "Quy phạm pháp luật “Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm\" gồm những thành phần nào",
+      "options": {
+        "A": "Quy định và chế tài",
+        "B": "Giả định",
+        "C": "Giả định và quy định",
+        "D": "Quy định"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 28,
+      "question": "Theo chủ nghĩa Mác- Lênin thì nguyên nhân trực tiếp dẫn đến sự ra đời của nhà nước là",
+      "options": {
+        "A": "Sự xuất hiện chế độ tư hữu tư liệu sản xuất",
+        "B": "Thượng đế sắp đặt như vậy",
+        "C": "Do mâu thuẫn giai cấp trong xã hội không thể điều hòa được",
+        "D": "Sự chiếm đoạt đất đai, lãnh thổ của dân tộc này đối với dân tộc khác"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "question": "Hệ thống pháp luật gồm",
+      "options": {
+        "A": "Hệ thống cấu trúc của pháp luật và hệ thống văn bản pháp luật",
+        "B": "Tập hợp hóa và pháp điển hóa",
+        "C": "Quy phạm pháp luật, chế định pháp luật, ngành luật",
+        "D": "Tất cả các phương án trên đều sai"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "question": "Lần phân công lao động xã hội thứ nhất trong xã hội cộng sản nguyên thủy là",
+      "options": {
+        "A": "Thương mại tách khỏi thủ công nghiệp, chăn nuôi và trồng trọt",
+        "B": "Chăn nuôi tách khỏi trồng trọt",
+        "C": "Thủ công nghiệp tách khỏi nông nghiệp và trồng trọt",
+        "D": "Thủ công nghiệp tách khỏi nông nghiệp"
+      },
+      "answer": "B"
+    }
+  ]
+}
